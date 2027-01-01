@@ -1,5 +1,27 @@
 # Principles of Recorded Analysis
 
+**Fourth Edition · Volumes I–X · V142**  
+Adam Anthony Rogers · Quotiens Press · Edition dated **31 December 2026**
+
+[Latest GitHub release](https://github.com/Adam-Anthony-Rogers/Principles-of-Recorded-Analysis/releases/tag/v4.0.0) · [Zenodo DOI 10.5281/zenodo.25859201](https://doi.org/10.5281/zenodo.25859201)
+
+[Read the PDF](https://github.com/Adam-Anthony-Rogers/Principles-of-Recorded-Analysis/releases/download/v4.0.0/Principles-of-Recorded-Analysis-4E-V142.pdf) · [Source ZIP](https://github.com/Adam-Anthony-Rogers/Principles-of-Recorded-Analysis/releases/download/v4.0.0/Principles-4E-V142-LaTeX.zip) · [Verification ZIP](https://github.com/Adam-Anthony-Rogers/Principles-of-Recorded-Analysis/releases/download/v4.0.0/Principles-4E-V142-Verification.zip)
+
+The Fourth Edition brings together the mathematical framework for exact recovery and impossibility results, updated proofs, verification programs and foundational questions. It distinguishes proved results under stated assumptions, conditional results and open conjectures.
+
+**Rogers’s conjecture (31 December 2026):** at the work limit, the least normalized delivery energy for reporting a fair bit by a deadline is independent of the target success probability s for 1/2 < s < 1 (the proposed constancy of Θ(s)). This remains open; the work-limit bounds are conditional and do not establish it.
+
+The full book is 8,299 pages; the LaTeX archive contains 790 editable pages and 7,509 preserved pages. The separate verification archive supplies the supporting materials.
+
+AI tools assisted with editing and computation. Independent human peer review remains outstanding.
+
+Preserves the preceding editions and their original publication records. Prior files, releases, commits and priority dates are retained.
+
+<details>
+<summary>Previous edition information (archived; retained for provenance)</summary>
+
+# Principles of Recorded Analysis
+
 **Third Edition · Volumes I–IX and Proof Companion**  
 Adam Anthony Rogers · Quotiens Press · 27 December 2026  
 *Journal of Recorded Analysis and Exact Quotients*
@@ -49,3 +71,6 @@ Consider the curves *xy* = 1 and *xy* = 2 as *x* approaches zero from above. In 
 Rogers, Adam Anthony. *Principles of Recorded Analysis*. 3rd ed., Volumes I–IX, with Proof Companion. Quotiens Press, 27 December 2026. https://doi.org/10.5281/zenodo.25706431
 
 Copyright © 2026 Adam Anthony Rogers
+
+
+</details>
